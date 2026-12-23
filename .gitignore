@@ -1,0 +1,28 @@
+# Secrets & user state
+config.json
+credentials.json
+token.json
+.env
+*.pem
+*.key
+
+# Local data & logs
+*.log
+*.db
+*.sqlite*
+notes.md
+*.lnk
+
+# Python / build artifacts
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec.bak
+
+# Large binary/model caches
+*.onnx
+*.glb
+models/

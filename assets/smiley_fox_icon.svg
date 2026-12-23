@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <!-- Outer badge warm rim gradient -->
+    <linearGradient id="rimGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF9A3C" />
+      <stop offset="50%" stop-color="#E86A2C" />
+      <stop offset="100%" stop-color="#C84B31" />
+    </linearGradient>
+
+    <!-- Dark slate squircle interior -->
+    <radialGradient id="bgGrad" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#22242E" />
+      <stop offset="70%" stop-color="#17181E" />
+      <stop offset="100%" stop-color="#14151A" />
+    </radialGradient>
+
+    <!-- Subtle inner warm accent stroke -->
+    <linearGradient id="innerRing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF9A3C" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#E86A2C" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#FF9A3C" stop-opacity="0.32" />
+    </linearGradient>
+
+    <!-- Soft ambient glow behind fox head -->
+    <radialGradient id="foxGlow" cx="50%" cy="54%" r="42%">
+      <stop offset="0%" stop-color="#FF9A3C" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#E86A2C" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#E86A2C" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded badge silhouette (squircle) with warm rim -->
+  <rect x="8" y="8" width="240" height="240" rx="58" ry="58" fill="url(#rimGrad)" />
+  <rect x="13" y="13" width="230" height="230" rx="53" ry="53" fill="url(#bgGrad)" />
+  <rect x="19" y="19" width="218" height="218" rx="47" ry="47" fill="none" stroke="url(#innerRing)" stroke-width="1.4" />
+
+  <!-- Subtle warm halo behind fox -->
+  <circle cx="128" cy="138" r="88" fill="url(#foxGlow)" />
+
+  <!-- Symmetrical Geometric Fox Head (axis x = 128) -->
+  <g id="fox-head" transform="translate(0, 2)" shape-rendering="geometricPrecision">
+    <!-- Seamless underfill silhouettes to prevent subpixel AA hairlines between facets -->
+    <polygon points="64,44 102,94 128,84 154,94 192,44 192,122 208,154 178,186 128,208 78,186 48,154 64,122" fill="#E86A2C" />
+    <polygon points="48,154 94,145 113,167 143,167 162,145 208,154 178,186 128,208 78,186" fill="#F2E0CE" />
+
+    <!-- Left Ear -->
+    <polygon points="64,44 102,94 64,122" fill="#E86A2C" stroke="#E86A2C" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="64,44 76,112 64,122" fill="#C84B31" stroke="#C84B31" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="64,44 102,94 84,104" fill="#FF9A3C" stroke="#FF9A3C" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="73,65 95,97 76,111" fill="#FFF3E6" stroke="#FFF3E6" stroke-width="0.4" stroke-linejoin="round" />
+
+    <!-- Right Ear (exact mirror of Left Ear) -->
+    <polygon points="192,44 154,94 192,122" fill="#E86A2C" stroke="#E86A2C" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="192,44 180,112 192,122" fill="#C84B31" stroke="#C84B31" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="192,44 154,94 172,104" fill="#F28A30" stroke="#F28A30" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="183,65 161,97 180,111" fill="#F7E8D8" stroke="#F7E8D8" stroke-width="0.4" stroke-linejoin="round" />
+
+    <!-- Crown & Forehead Facets -->
+    <polygon points="128,84 102,94 128,126" fill="#FF9A3C" stroke="#FF9A3C" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="128,84 154,94 128,126" fill="#F2822E" stroke="#F2822E" stroke-width="0.5" stroke-linejoin="round" />
+
+    <!-- Upper Side Face / Brow Facets -->
+    <polygon points="102,94 64,122 94,145 128,126" fill="#E86A2C" stroke="#E86A2C" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="154,94 192,122 162,145 128,126" fill="#DF6028" stroke="#DF6028" stroke-width="0.5" stroke-linejoin="round" />
+
+    <!-- Outer Temple Facets -->
+    <polygon points="64,122 48,154 94,145" fill="#C84B31" stroke="#C84B31" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="192,122 208,154 162,145" fill="#C04329" stroke="#C04329" stroke-width="0.5" stroke-linejoin="round" />
+
+    <!-- Tapered Nose Bridge Facets -->
+    <polygon points="128,126 94,145 113,167 128,159" fill="#FF9A3C" stroke="#FF9A3C" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="128,126 162,145 143,167 128,159" fill="#EF762C" stroke="#EF762C" stroke-width="0.5" stroke-linejoin="round" />
+
+    <!-- Cream Cheeks & Jaw Facets (#FFF3E6) -->
+    <polygon points="48,154 94,145 113,167" fill="#FFF3E6" stroke="#FFF3E6" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="208,154 162,145 143,167" fill="#F6E6D6" stroke="#F6E6D6" stroke-width="0.5" stroke-linejoin="round" />
+
+    <polygon points="48,154 113,167 78,186" fill="#F5E4D3" stroke="#F5E4D3" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="208,154 143,167 178,186" fill="#ECD7C2" stroke="#ECD7C2" stroke-width="0.5" stroke-linejoin="round" />
+
+    <polygon points="78,186 113,167 128,208" fill="#E9D3BC" stroke="#E9D3BC" stroke-width="0.5" stroke-linejoin="round" />
+    <polygon points="178,186 143,167 128,208" fill="#DFC5AC" stroke="#DFC5AC" stroke-width="0.5" stroke-linejoin="round" />
+
+    <!-- Center Cream Muzzle -->
+    <polygon points="113,167 143,167 128,208" fill="#FFF3E6" stroke="#FFF3E6" stroke-width="0.5" stroke-linejoin="round" />
+
+    <!-- Subtle inner jawline accent highlight -->
+    <polygon points="118,176 138,176 128,203" fill="#FFF9F2" opacity="0.55" />
+
+    <!-- Crisp Dark Slate Eyes (#14151A) with bright white catchlights -->
+    <circle cx="96" cy="130" r="8.4" fill="#14151A" />
+    <circle cx="93.2" cy="127.0" r="2.8" fill="#FFFFFF" />
+    <circle cx="99.0" cy="133.2" r="1.2" fill="#FF9A3C" opacity="0.7" />
+
+    <circle cx="160" cy="130" r="8.4" fill="#14151A" />
+    <circle cx="157.2" cy="127.0" r="2.8" fill="#FFFFFF" />
+    <circle cx="163.0" cy="133.2" r="1.2" fill="#FF9A3C" opacity="0.7" />
+
+    <!-- Geometric Diamond Nose -->
+    <polygon points="128,154 116,164 128,173.5 140,164" fill="#14151A" />
+    <polygon points="128,156.5 121.5,161.5 128,162.5 134.5,161.5" fill="#FFFFFF" opacity="0.28" />
+
+    <!-- Minimalist Symmetrical Smile -->
+    <path d="M 128 172.5 L 128 179.5 M 112 180.5 Q 120 188.5 128 179.5 Q 136 188.5 144 180.5"
+          fill="none"
+          stroke="#14151A"
+          stroke-width="3.6"
+          stroke-linecap="round"
+          stroke-linejoin="round" />
+  </g>
+</svg>
